@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.22)
 
 set(CXX_DISABLE_WERROR 1)
-set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD 17)
 
 set(PROJECT_NAME KinovaController)
 set(PROJECT_DESCRIPTION "KinovaController")
@@ -20,9 +20,7 @@ endif()
 
 add_subdirectory(src)
 
-# if(BUILD_TESTING)
-#   add_subdirectory(tests)
-# endif()
+# if(BUILD_TESTING) add_subdirectory(tests) endif()
 
 configure_file(etc/KinovaController.in.yaml
                "${CMAKE_CURRENT_BINARY_DIR}/etc/KinovaController.yaml")
